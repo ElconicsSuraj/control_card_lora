@@ -1,0 +1,15 @@
+../gpio/gpio.cpp:23:1:gpio::gpio()	1
+../gpio/gpio.cpp:28:1:gpio::gpio(GPIO_TypeDef*, uint16_t)	1
+../gpio/gpio.cpp:34:1:gpio::~gpio()	1
+../gpio/gpio.cpp:34:1:virtual gpio::~gpio()	1
+../gpio/gpio.cpp:38:6:void gpio::on()	1
+../gpio/gpio.cpp:43:6:void gpio::off()	1
+../gpio/gpio.cpp:48:6:void gpio::toggle()	1
+../gpio/gpio.cpp:53:9:uint8_t gpio::read()	1
+../gpio/gpio.cpp:58:6:void gpio::on(GPIO_TypeDef*, uint16_t)	1
+../gpio/gpio.cpp:63:6:void gpio::off(GPIO_TypeDef*, uint16_t)	1
+../gpio/gpio.cpp:68:6:void gpio::toggle(GPIO_TypeDef*, uint16_t)	1
+../gpio/gpio.cpp:73:9:uint8_t gpio::read(GPIO_TypeDef*, uint16_t)	1
+../gpio/gpio.cpp:76:1:void __static_initialization_and_destruction_0(int, int)	5
+../gpio/gpio.cpp:76:1:cpp)	1
+../gpio/gpio.cpp:76:1:cpp)	1

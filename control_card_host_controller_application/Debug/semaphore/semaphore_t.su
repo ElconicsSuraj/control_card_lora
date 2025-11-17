@@ -1,0 +1,8 @@
+../semaphore/semaphore_t.cpp:16:1:semaphore_t::semaphore_t(char*)	24	static
+../semaphore/semaphore_t.cpp:24:1:semaphore_t::~semaphore_t()	16	static
+../semaphore/semaphore_t.cpp:24:1:virtual semaphore_t::~semaphore_t()	16	static
+../semaphore/semaphore_t.cpp:29:9:uint8_t semaphore_t::acquire(uint32_t)	16	static
+../semaphore/semaphore_t.cpp:41:9:uint8_t semaphore_t::release()	16	static
+../semaphore/semaphore_t.cpp:51:1:void __static_initialization_and_destruction_0(int, int)	16	static
+../semaphore/semaphore_t.cpp:51:1:cpp)	8	static
+../semaphore/semaphore_t.cpp:51:1:cpp)	8	static
