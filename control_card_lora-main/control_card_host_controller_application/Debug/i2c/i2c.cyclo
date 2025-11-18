@@ -1,0 +1,5 @@
+../i2c/i2c.cpp:13:1:i2c::i2c(I2C_HandleTypeDef*)	1
+../i2c/i2c.cpp:19:1:i2c::~i2c()	1
+../i2c/i2c.cpp:19:1:virtual i2c::~i2c()	1
+../i2c/i2c.cpp:25:6:void i2c::memory_read(uint8_t*, uint16_t, uint16_t, uint16_t)	1
+../i2c/i2c.cpp:31:6:void i2c::memory_write(uint8_t*, uint16_t, uint16_t, uint16_t)	1

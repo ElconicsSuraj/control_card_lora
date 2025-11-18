@@ -1,0 +1,10 @@
+16:12:41 **** Incremental Build of configuration Debug for project marine_room_automation_control_card ****
+make -j20 all 
+arm-none-eabi-size  marine_room_automation_control_card.elf 
+   text	   data	    bss	    dec	    hex	filename
+  63548	    100	 274684	 338332	  5299c	marine_room_automation_control_card.elf
+Finished building: default.size.stdout
+ 
+
+16:12:41 Build Finished. 0 errors, 0 warnings. (took 264ms)
+

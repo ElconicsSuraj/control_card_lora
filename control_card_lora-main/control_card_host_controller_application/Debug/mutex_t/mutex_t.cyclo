@@ -1,0 +1,8 @@
+../mutex_t/mutex_t.cpp:20:1:mutex_t::mutex_t(char*)	1
+../mutex_t/mutex_t.cpp:26:1:mutex_t::~mutex_t()	1
+../mutex_t/mutex_t.cpp:26:1:virtual mutex_t::~mutex_t()	1
+../mutex_t/mutex_t.cpp:32:9:uint8_t mutex_t::lock(uint32_t)	2
+../mutex_t/mutex_t.cpp:45:6:void mutex_t::unlock()	1
+../mutex_t/mutex_t.cpp:48:1:void __static_initialization_and_destruction_0(int, int)	5
+../mutex_t/mutex_t.cpp:48:1:cpp)	1
+../mutex_t/mutex_t.cpp:48:1:cpp)	1

@@ -1,0 +1,16 @@
+../usart_wrapper/usart_class.cpp:26:1:usart::usart(UART_HandleTypeDef*, mutex_t&)	1
+../usart_wrapper/usart_class.cpp:32:1:usart::~usart()	1
+../usart_wrapper/usart_class.cpp:32:1:virtual usart::~usart()	1
+../usart_wrapper/usart_class.cpp:38:9:uint8_t usart::set_baudrate(uint32_t)	1
+../usart_wrapper/usart_class.cpp:48:10:uint32_t usart::get_baudrate()	1
+../usart_wrapper/usart_class.cpp:54:6:)	3
+../usart_wrapper/usart_class.cpp:74:6:void usart::send_bytes(uint8_t*, uint16_t)	2
+../usart_wrapper/usart_class.cpp:86:6:void usart::send_bytes(char*)	2
+../usart_wrapper/usart_class.cpp:99:6:void usart::register_rx_callback(void (*)(UART_HandleTypeDef*))	1
+../usart_wrapper/usart_class.cpp:105:6:void usart::unregister_rx_callback()	1
+../usart_wrapper/usart_class.cpp:111:6:void usart::enable_interrupt()	1
+../usart_wrapper/usart_class.cpp:117:6:void usart::init()	1
+../usart_wrapper/usart_class.cpp:126:6:void usart::deinit()	1
+../usart_wrapper/usart_class.cpp:132:1:void __static_initialization_and_destruction_0(int, int)	5
+../usart_wrapper/usart_class.cpp:132:1:cpp)	1
+../usart_wrapper/usart_class.cpp:132:1:cpp)	1

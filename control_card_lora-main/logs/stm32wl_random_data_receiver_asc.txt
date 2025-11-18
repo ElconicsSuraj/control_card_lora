@@ -1,0 +1,2300 @@
+Docklight Log File (ASCII) - Started 11/17/2025 14:08:44.763 
+
+11/17/2025 14:07:51.013 [RX] - A10000061E061E00000000000D<CR><LF>
+01/01 00:03:05:<CR><LF>
+TX Now: A10000061E061E0000000000<CR><LF>
+<CR><LF>
+01/01 00:03:05: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 14:07:54.568 [RX] - - Port        2 <CR><LF>
+- Fcnt        4 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 14:08:52.147 [RX] - A10000061F061F00000000000D<CR><LF>
+01/01 00:04:06:<CR><LF>
+TX Now: A10000061F061F0000000000<CR><LF>
+<CR><LF>
+01/01 00:04:06: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 14:08:55.702 [RX] - - Port        2 <CR><LF>
+- Fcnt        5 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 14:09:53.275 [RX] - A100000620062000000000000D<CR><LF>
+01/01 00:05:07:<CR><LF>
+TX Now: A10000062006200000000000<CR><LF>
+<CR><LF>
+01/01 00:05:07: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 14:09:56.830 [RX] - - Port        2 <CR><LF>
+- Fcnt        6 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 14:10:54.410 [RX] - A100000621062100000000000D<CR><LF>
+01/01 00:06:08:<CR><LF>
+TX Now: A10000062106210000000000<CR><LF>
+<CR><LF>
+01/01 00:06:08: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 14:10:57.966 [RX] - - Port        2 <CR><LF>
+- Fcnt        7 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 14:11:55.551 [RX] - A100000622062200000000000D<CR><LF>
+01/01 00:07:09:<CR><LF>
+TX Now: A10000062206220000000000<CR><LF>
+<CR><LF>
+01/01 00:07:09: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 14:11:59.106 [RX] - - Port        2 <CR><LF>
+- Fcnt        8 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 14:12:56.687 [RX] - A100000623062300000000000D<CR><LF>
+01/01 00:08:10:<CR><LF>
+TX Now: A10000062306230000000000<CR><LF>
+<CR><LF>
+01/01 00:08:10: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 14:13:00.243 [RX] - - Port        2 <CR><LF>
+- Fcnt        9 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 14:13:57.822 [RX] - A100000624062400000000000D<CR><LF>
+01/01 00:09:11:<CR><LF>
+TX Now: A10000062406240000000000<CR><LF>
+<CR><LF>
+01/01 00:09:11: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 14:14:01.375 [RX] - - Port        2 <CR><LF>
+- Fcnt        10 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 14:14:58.962 [RX] - A100000625062500000000000D<CR><LF>
+01/01 00:10:13:<CR><LF>
+TX Now: A10000062506250000000000<CR><LF>
+<CR><LF>
+01/01 00:10:13: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 14:15:02.518 [RX] - - Port        2 <CR><LF>
+- Fcnt        11 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 14:16:00.104 [RX] - A100000626062600000000000D<CR><LF>
+01/01 00:11:14:<CR><LF>
+TX Now: A10000062606260000000000<CR><LF>
+<CR><LF>
+01/01 00:11:14: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 14:16:03.659 [RX] - - Port        2 <CR><LF>
+- Fcnt        12 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 14:17:01.244 [RX] - A100000627062700000000000D<CR><LF>
+01/01 00:12:15:<CR><LF>
+TX Now: A10000062706270000000000<CR><LF>
+<CR><LF>
+01/01 00:12:15: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 14:17:04.804 [RX] - - Port        2 <CR><LF>
+- Fcnt        13 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 14:18:02.384 [RX] - A100000628062800000000000D<CR><LF>
+01/01 00:13:16:<CR><LF>
+TX Now: A10000062806280000000000<CR><LF>
+<CR><LF>
+01/01 00:13:16: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 14:18:05.948 [RX] - - Port        2 <CR><LF>
+- Fcnt        14 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 14:19:03.528 [RX] - A100000629062900000000000D<CR><LF>
+01/01 00:14:17:<CR><LF>
+TX Now: A10000062906290000000000<CR><LF>
+<CR><LF>
+01/01 00:14:17: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 14:19:07.084 [RX] - - Port        2 <CR><LF>
+- Fcnt        15 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 14:20:04.675 [RX] - A10000062A062A00000000000D<CR><LF>
+01/01 00:15:18:<CR><LF>
+TX Now: A10000062A062A0000000000<CR><LF>
+<CR><LF>
+01/01 00:15:18: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 14:20:08.228 [RX] - - Port        2 <CR><LF>
+- Fcnt        16 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 14:21:05.817 [RX] - A10000062B062B00000000000D<CR><LF>
+01/01 00:16:20:<CR><LF>
+TX Now: A10000062B062B0000000000<CR><LF>
+<CR><LF>
+01/01 00:16:20: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 14:21:09.372 [RX] - - Port        2 <CR><LF>
+- Fcnt        17 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 14:22:06.955 [RX] - A10000062C062C00000000000D<CR><LF>
+01/01 00:17:21:<CR><LF>
+TX Now: A10000062C062C0000000000<CR><LF>
+<CR><LF>
+01/01 00:17:21: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 14:22:10.510 [RX] - - Port        2 <CR><LF>
+- Fcnt        18 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 14:23:08.104 [RX] - A10000062D062D00000000000D<CR><LF>
+01/01 00:18:22:<CR><LF>
+TX Now: A10000062D062D0000000000<CR><LF>
+<CR><LF>
+01/01 00:18:22: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 14:23:11.659 [RX] - - Port        2 <CR><LF>
+- Fcnt        19 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 14:24:09.251 [RX] - A10000062E062E00000000000D<CR><LF>
+01/01 00:19:23:<CR><LF>
+TX Now: A10000062E062E0000000000<CR><LF>
+<CR><LF>
+01/01 00:19:23: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 14:24:12.807 [RX] - - Port        2 <CR><LF>
+- Fcnt        20 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 14:25:10.404 [RX] - A10000062F062F00000000000D<CR><LF>
+01/01 00:20:24:<CR><LF>
+TX Now: A10000062F062F0000000000<CR><LF>
+<CR><LF>
+01/01 00:20:24: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 14:25:13.953 [RX] - - Port        2 <CR><LF>
+- Fcnt        21 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 14:26:11.544 [RX] - A100000630063000000000000D<CR><LF>
+01/01 00:21:25:<CR><LF>
+TX Now: A10000063006300000000000<CR><LF>
+<CR><LF>
+01/01 00:21:25: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 14:26:15.100 [RX] - - Port        2 <CR><LF>
+- Fcnt        22 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 14:27:12.689 [RX] - A100000631063100000000000D<CR><LF>
+01/01 00:22:27:<CR><LF>
+TX Now: A10000063106310000000000<CR><LF>
+<CR><LF>
+01/01 00:22:27: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 14:27:16.244 [RX] - - Port        2 <CR><LF>
+- Fcnt        23 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 14:28:13.833 [RX] - A100000632063200000000000D<CR><LF>
+01/01 00:23:28:<CR><LF>
+TX Now: A10000063206320000000000<CR><LF>
+<CR><LF>
+01/01 00:23:28: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 14:28:17.389 [RX] - - Port        2 <CR><LF>
+- Fcnt        24 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 14:29:14.978 [RX] - A100000633063300000000000D<CR><LF>
+01/01 00:24:29:<CR><LF>
+TX Now: A10000063306330000000000<CR><LF>
+<CR><LF>
+01/01 00:24:29: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 14:29:18.534 [RX] - - Port        2 <CR><LF>
+- Fcnt        25 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 14:30:16.121 [RX] - A100000634063400000000000D<CR><LF>
+01/01 00:25:30:<CR><LF>
+TX Now: A10000063406340000000000<CR><LF>
+<CR><LF>
+01/01 00:25:30: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 14:30:19.675 [RX] - - Port        2 <CR><LF>
+- Fcnt        26 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 14:31:17.269 [RX] - A100000635063500000000000D<CR><LF>
+01/01 00:26:31:<CR><LF>
+TX Now: A10000063506350000000000<CR><LF>
+<CR><LF>
+01/01 00:26:31: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 14:31:20.822 [RX] - - Port        2 <CR><LF>
+- Fcnt        27 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 14:32:18.410 [RX] - A100000636063600000000000D<CR><LF>
+01/01 00:27:32:<CR><LF>
+TX Now: A10000063606360000000000<CR><LF>
+<CR><LF>
+01/01 00:27:32: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 14:32:21.966 [RX] - - Port        2 <CR><LF>
+- Fcnt        28 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 14:33:19.553 [RX] - A100000637063700000000000D<CR><LF>
+01/01 00:28:33:<CR><LF>
+TX Now: A10000063706370000000000<CR><LF>
+<CR><LF>
+01/01 00:28:33: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 14:33:23.112 [RX] - - Port        2 <CR><LF>
+- Fcnt        29 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 14:34:20.691 [RX] - A100000638063800000000000D<CR><LF>
+01/01 00:29:35:<CR><LF>
+TX Now: A10000063806380000000000<CR><LF>
+<CR><LF>
+01/01 00:29:35: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 14:34:24.246 [RX] - - Port        2 <CR><LF>
+- Fcnt        30 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 14:35:21.828 [RX] - A100000639063900000000000D<CR><LF>
+01/01 00:30:36:<CR><LF>
+TX Now: A10000063906390000000000<CR><LF>
+<CR><LF>
+01/01 00:30:36: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 14:35:25.384 [RX] - - Port        2 <CR><LF>
+- Fcnt        31 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 14:36:22.967 [RX] - A10000063A063A00000000000D<CR><LF>
+01/01 00:31:37:<CR><LF>
+TX Now: A10000063A063A0000000000<CR><LF>
+<CR><LF>
+01/01 00:31:37: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 14:36:26.522 [RX] - - Port        2 <CR><LF>
+- Fcnt        32 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 14:37:24.115 [RX] - A10000063B063B00000000000D<CR><LF>
+01/01 00:32:38:<CR><LF>
+TX Now: A10000063B063B0000000000<CR><LF>
+<CR><LF>
+01/01 00:32:38: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 14:37:27.670 [RX] - - Port        2 <CR><LF>
+- Fcnt        33 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 14:38:25.261 [RX] - A10000063C063C00000000000D<CR><LF>
+01/01 00:33:39:<CR><LF>
+TX Now: A10000063C063C0000000000<CR><LF>
+<CR><LF>
+01/01 00:33:39: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 14:38:28.816 [RX] - - Port        2 <CR><LF>
+- Fcnt        34 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 14:39:26.408 [RX] - A10000063D063D00000000000D<CR><LF>
+01/01 00:34:40:<CR><LF>
+TX Now: A10000063D063D0000000000<CR><LF>
+<CR><LF>
+01/01 00:34:40: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 14:39:29.962 [RX] - - Port        2 <CR><LF>
+- Fcnt        35 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 14:40:27.549 [RX] - A10000063E063E00000000000D<CR><LF>
+01/01 00:35:42:<CR><LF>
+TX Now: A10000063E063E0000000000<CR><LF>
+<CR><LF>
+01/01 00:35:42: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 14:40:31.105 [RX] - - Port        2 <CR><LF>
+- Fcnt        36 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 14:41:28.698 [RX] - A10000063F063F00000000000D<CR><LF>
+01/01 00:36:43:<CR><LF>
+TX Now: A10000063F063F0000000000<CR><LF>
+<CR><LF>
+01/01 00:36:43: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 14:41:32.251 [RX] - - Port        2 <CR><LF>
+- Fcnt        37 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 14:42:29.839 [RX] - A100000640064000000000000D<CR><LF>
+01/01 00:37:44:<CR><LF>
+TX Now: A10000064006400000000000<CR><LF>
+<CR><LF>
+01/01 00:37:44: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 14:42:33.396 [RX] - - Port        2 <CR><LF>
+- Fcnt        38 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 14:43:30.988 [RX] - A100000641064100000000000D<CR><LF>
+01/01 00:38:45:<CR><LF>
+TX Now: A10000064106410000000000<CR><LF>
+<CR><LF>
+01/01 00:38:45: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 14:43:34.543 [RX] - - Port        2 <CR><LF>
+- Fcnt        39 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 14:44:32.129 [RX] - A100000642064200000000000D<CR><LF>
+01/01 00:39:46:<CR><LF>
+TX Now: A10000064206420000000000<CR><LF>
+<CR><LF>
+01/01 00:39:46: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 14:44:35.684 [RX] - - Port        2 <CR><LF>
+- Fcnt        40 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 14:45:33.274 [RX] - A100000643064300000000000D<CR><LF>
+01/01 00:40:47:<CR><LF>
+TX Now: A10000064306430000000000<CR><LF>
+<CR><LF>
+01/01 00:40:47: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 14:45:36.830 [RX] - - Port        2 <CR><LF>
+- Fcnt        41 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 14:46:34.424 [RX] - A100000644064400000000000D<CR><LF>
+01/01 00:41:49:<CR><LF>
+TX Now: A10000064406440000000000<CR><LF>
+<CR><LF>
+01/01 00:41:49: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 14:46:37.981 [RX] - - Port        2 <CR><LF>
+- Fcnt        42 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 14:47:35.576 [RX] - A100000645064500000000000D<CR><LF>
+01/01 00:42:50:<CR><LF>
+TX Now: A10000064506450000000000<CR><LF>
+<CR><LF>
+01/01 00:42:50: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 14:47:39.140 [RX] - - Port        2 <CR><LF>
+- Fcnt        43 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 14:48:36.724 [RX] - A100000646064600000000000D<CR><LF>
+01/01 00:43:51:<CR><LF>
+TX Now: A10000064606460000000000<CR><LF>
+<CR><LF>
+01/01 00:43:51: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 14:48:40.280 [RX] - - Port        2 <CR><LF>
+- Fcnt        44 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 14:49:37.879 [RX] - A100000647064700000000000D<CR><LF>
+01/01 00:44:52:<CR><LF>
+TX Now: A10000064706470000000000<CR><LF>
+<CR><LF>
+01/01 00:44:52: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 14:49:41.434 [RX] - - Port        2 <CR><LF>
+- Fcnt        45 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 14:50:39.034 [RX] - A100000648064800000000000D<CR><LF>
+01/01 00:45:53:<CR><LF>
+TX Now: A10000064806480000000000<CR><LF>
+<CR><LF>
+01/01 00:45:53: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 14:50:42.590 [RX] - - Port        2 <CR><LF>
+- Fcnt        46 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 14:51:40.184 [RX] - A100000649064900000000000D<CR><LF>
+01/01 00:46:54:<CR><LF>
+TX Now: A10000064906490000000000<CR><LF>
+<CR><LF>
+01/01 00:46:54: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 14:51:43.740 [RX] - - Port        2 <CR><LF>
+- Fcnt        47 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 14:52:41.339 [RX] - A10000064A064A00000000000D<CR><LF>
+01/01 00:47:56:<CR><LF>
+TX Now: A10000064A064A0000000000<CR><LF>
+<CR><LF>
+01/01 00:47:56: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 14:52:44.890 [RX] - - Port        2 <CR><LF>
+- Fcnt        48 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 14:53:42.477 [RX] - A10000064B064B00000000000D<CR><LF>
+01/01 00:48:57:<CR><LF>
+TX Now: A10000064B064B0000000000<CR><LF>
+<CR><LF>
+01/01 00:48:57: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 14:53:46.033 [RX] - - Port        2 <CR><LF>
+- Fcnt        49 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 14:54:43.620 [RX] - A10000064C064C00000000000D<CR><LF>
+01/01 00:49:58:<CR><LF>
+TX Now: A10000064C064C0000000000<CR><LF>
+<CR><LF>
+01/01 00:49:58: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 14:54:47.175 [RX] - - Port        2 <CR><LF>
+- Fcnt        50 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 14:55:44.760 [RX] - A10000064D064D00000000000D<CR><LF>
+01/01 00:50:59:<CR><LF>
+TX Now: A10000064D064D0000000000<CR><LF>
+<CR><LF>
+01/01 00:50:59: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 14:55:48.316 [RX] - - Port        2 <CR><LF>
+- Fcnt        51 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 14:56:45.909 [RX] - A10000064E064E00000000000D<CR><LF>
+01/01 00:52:00:<CR><LF>
+TX Now: A10000064E064E0000000000<CR><LF>
+<CR><LF>
+01/01 00:52:00: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 14:56:49.466 [RX] - - Port        2 <CR><LF>
+- Fcnt        52 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 14:57:47.058 [RX] - A10000064F064F00000000000D<CR><LF>
+01/01 00:53:01:<CR><LF>
+TX Now: A10000064F064F0000000000<CR><LF>
+<CR><LF>
+01/01 00:53:01: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 14:57:50.609 [RX] - - Port        2 <CR><LF>
+- Fcnt        53 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 14:58:48.199 [RX] - A100000650065000000000000D<CR><LF>
+01/01 00:54:02:<CR><LF>
+TX Now: A10000065006500000000000<CR><LF>
+<CR><LF>
+01/01 00:54:02: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 14:58:51.754 [RX] - - Port        2 <CR><LF>
+- Fcnt        54 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 14:59:49.342 [RX] - A100000651065100000000000D<CR><LF>
+01/01 00:55:04:<CR><LF>
+TX Now: A10000065106510000000000<CR><LF>
+<CR><LF>
+01/01 00:55:04: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 14:59:52.897 [RX] - - Port        2 <CR><LF>
+- Fcnt        55 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 15:00:50.486 [RX] - A100000652065200000000000D<CR><LF>
+01/01 00:56:05:<CR><LF>
+TX Now: A10000065206520000000000<CR><LF>
+<CR><LF>
+01/01 00:56:05: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 15:00:54.041 [RX] - - Port        2 <CR><LF>
+- Fcnt        56 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 15:01:51.623 [RX] - A100000653065300000000000D<CR><LF>
+01/01 00:57:06:<CR><LF>
+TX Now: A10000065306530000000000<CR><LF>
+<CR><LF>
+01/01 00:57:06: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 15:01:55.179 [RX] - - Port        2 <CR><LF>
+- Fcnt        57 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 15:02:52.771 [RX] - A100000654065400000000000D<CR><LF>
+01/01 00:58:07:<CR><LF>
+TX Now: A10000065406540000000000<CR><LF>
+<CR><LF>
+01/01 00:58:07: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 15:02:56.325 [RX] - - Port        2 <CR><LF>
+- Fcnt        58 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 15:03:53.917 [RX] - A100000655065500000000000D<CR><LF>
+01/01 00:59:08:<CR><LF>
+TX Now: A10000065506550000000000<CR><LF>
+<CR><LF>
+01/01 00:59:08: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 15:03:57.472 [RX] - - Port        2 <CR><LF>
+- Fcnt        59 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 15:04:55.062 [RX] - A100000656065600000000000D<CR><LF>
+01/01 01:00:09:<CR><LF>
+TX Now: A10000065606560000000000<CR><LF>
+<CR><LF>
+01/01 01:00:09: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 15:04:58.617 [RX] - - Port        2 <CR><LF>
+- Fcnt        60 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 15:05:56.211 [RX] - A100000657065700000000000D<CR><LF>
+01/01 01:01:11:<CR><LF>
+TX Now: A10000065706570000000000<CR><LF>
+<CR><LF>
+01/01 01:01:11: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 15:05:59.767 [RX] - - Port        2 <CR><LF>
+- Fcnt        61 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 15:06:57.355 [RX] - A100000658065800000000000D<CR><LF>
+01/01 01:02:12:<CR><LF>
+TX Now: A10000065806580000000000<CR><LF>
+<CR><LF>
+01/01 01:02:12: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 15:07:00.909 [RX] - - Port        2 <CR><LF>
+- Fcnt        62 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 15:07:58.504 [RX] - A100000659065900000000000D<CR><LF>
+01/01 01:03:13:<CR><LF>
+TX Now: A10000065906590000000000<CR><LF>
+<CR><LF>
+01/01 01:03:13: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 15:08:02.061 [RX] - - Port        2 <CR><LF>
+- Fcnt        63 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 15:08:59.651 [RX] - A10000065A065A00000000000D<CR><LF>
+01/01 01:04:14:<CR><LF>
+TX Now: A10000065A065A0000000000<CR><LF>
+<CR><LF>
+01/01 01:04:14: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 15:09:03.206 [RX] - - Port        2 <CR><LF>
+- Fcnt        64 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 15:10:00.800 [RX] - A10000065B065B00000000000D<CR><LF>
+01/01 01:05:15:<CR><LF>
+TX Now: A10000065B065B0000000000<CR><LF>
+<CR><LF>
+01/01 01:05:15: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 15:10:04.355 [RX] - - Port        2 <CR><LF>
+- Fcnt        65 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 15:11:01.947 [RX] - A10000065C065C00000000000D<CR><LF>
+01/01 01:06:16:<CR><LF>
+TX Now: A10000065C065C0000000000<CR><LF>
+<CR><LF>
+01/01 01:06:16: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 15:11:05.502 [RX] - - Port        2 <CR><LF>
+- Fcnt        66 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 15:12:03.097 [RX] - A10000065D065D00000000000D<CR><LF>
+01/01 01:07:18:<CR><LF>
+TX Now: A10000065D065D0000000000<CR><LF>
+<CR><LF>
+01/01 01:07:18: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 15:12:06.654 [RX] - - Port        2 <CR><LF>
+- Fcnt        67 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 15:13:04.250 [RX] - A10000065E065E00000000000D<CR><LF>
+01/01 01:08:19:<CR><LF>
+TX Now: A10000065E065E0000000000<CR><LF>
+<CR><LF>
+01/01 01:08:19: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 15:13:07.806 [RX] - - Port        2 <CR><LF>
+- Fcnt        68 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 15:14:05.405 [RX] - A10000065F065F00000000000D<CR><LF>
+01/01 01:09:20:<CR><LF>
+TX Now: A10000065F065F0000000000<CR><LF>
+<CR><LF>
+01/01 01:09:20: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 15:14:08.960 [RX] - - Port        2 <CR><LF>
+- Fcnt        69 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 15:15:06.562 [RX] - A100000660066000000000000D<CR><LF>
+01/01 01:10:21:<CR><LF>
+TX Now: A10000066006600000000000<CR><LF>
+<CR><LF>
+01/01 01:10:21: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 15:15:10.118 [RX] - - Port        2 <CR><LF>
+- Fcnt        70 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 15:16:07.728 [RX] - A100000661066100000000000D<CR><LF>
+01/01 01:11:22:<CR><LF>
+TX Now: A10000066106610000000000<CR><LF>
+<CR><LF>
+01/01 01:11:22: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 15:16:11.284 [RX] - - Port        2 <CR><LF>
+- Fcnt        71 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 15:17:08.888 [RX] - A100000662066200000000000D<CR><LF>
+01/01 01:12:23:<CR><LF>
+TX Now: A10000066206620000000000<CR><LF>
+<CR><LF>
+01/01 01:12:23: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 15:17:12.443 [RX] - - Port        2 <CR><LF>
+- Fcnt        72 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 15:18:10.051 [RX] - A100000663066300000000000D<CR><LF>
+01/01 01:13:25:<CR><LF>
+TX Now: A10000066306630000000000<CR><LF>
+<CR><LF>
+01/01 01:13:25: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 15:18:13.607 [RX] - - Port        2 <CR><LF>
+- Fcnt        73 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 15:19:11.217 [RX] - A100000664066400000000000D<CR><LF>
+01/01 01:14:26:<CR><LF>
+TX Now: A10000066406640000000000<CR><LF>
+<CR><LF>
+01/01 01:14:26: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 15:19:14.771 [RX] - - Port        2 <CR><LF>
+- Fcnt        74 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 15:20:12.371 [RX] - A100000665066500000000000D<CR><LF>
+01/01 01:15:27:<CR><LF>
+TX Now: A10000066506650000000000<CR><LF>
+<CR><LF>
+01/01 01:15:27: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 15:20:15.927 [RX] - - Port        2 <CR><LF>
+- Fcnt        75 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 15:21:13.531 [RX] - A100000666066600000000000D<CR><LF>
+01/01 01:16:28:<CR><LF>
+TX Now: A10000066606660000000000<CR><LF>
+<CR><LF>
+01/01 01:16:28: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 15:21:17.087 [RX] - - Port        2 <CR><LF>
+- Fcnt        76 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 15:22:14.684 [RX] - A100000667066700000000000D<CR><LF>
+01/01 01:17:29:<CR><LF>
+TX Now: A10000066706670000000000<CR><LF>
+<CR><LF>
+01/01 01:17:29: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 15:22:18.240 [RX] - - Port        2 <CR><LF>
+- Fcnt        77 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 15:23:15.839 [RX] - A100000668066800000000000D<CR><LF>
+01/01 01:18:30:<CR><LF>
+TX Now: A10000066806680000000000<CR><LF>
+<CR><LF>
+01/01 01:18:30: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 15:23:19.399 [RX] - - Port        2 <CR><LF>
+- Fcnt        78 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 15:24:16.996 [RX] - A100000669066900000000000D<CR><LF>
+01/01 01:19:32:<CR><LF>
+TX Now: A10000066906690000000000<CR><LF>
+<CR><LF>
+01/01 01:19:32: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 15:24:20.551 [RX] - - Port        2 <CR><LF>
+- Fcnt        79 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 15:25:18.152 [RX] - A10000066A066A00000000000D<CR><LF>
+01/01 01:20:33:<CR><LF>
+TX Now: A10000066A066A0000000000<CR><LF>
+<CR><LF>
+01/01 01:20:33: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 15:25:21.707 [RX] - - Port        2 <CR><LF>
+- Fcnt        80 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 15:26:19.312 [RX] - A10000066B066B00000000000D<CR><LF>
+01/01 01:21:34:<CR><LF>
+TX Now: A10000066B066B0000000000<CR><LF>
+<CR><LF>
+01/01 01:21:34: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 15:26:22.867 [RX] - - Port        2 <CR><LF>
+- Fcnt        81 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 15:27:20.469 [RX] - A10000066C066C00000000000D<CR><LF>
+01/01 01:22:35:<CR><LF>
+TX Now: A10000066C066C0000000000<CR><LF>
+<CR><LF>
+01/01 01:22:35: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 15:27:24.024 [RX] - - Port        2 <CR><LF>
+- Fcnt        82 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 15:28:21.651 [RX] - A10000066D066D00000000000D<CR><LF>
+01/01 01:23:36:<CR><LF>
+TX Now: A10000066D066D0000000000<CR><LF>
+<CR><LF>
+01/01 01:23:36: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 15:28:25.178 [RX] - - Port        2 <CR><LF>
+- Fcnt        83 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 15:29:22.781 [RX] - A10000066E066E00000000000D<CR><LF>
+01/01 01:24:37:<CR><LF>
+TX Now: A10000066E066E0000000000<CR><LF>
+<CR><LF>
+01/01 01:24:37: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 15:29:26.335 [RX] - - Port        2 <CR><LF>
+- Fcnt        84 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 15:30:23.935 [RX] - A10000066F066F00000000000D<CR><LF>
+01/01 01:25:39:<CR><LF>
+TX Now: A10000066F066F0000000000<CR><LF>
+<CR><LF>
+01/01 01:25:39: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 15:30:27.490 [RX] - - Port        2 <CR><LF>
+- Fcnt        85 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 15:31:25.092 [RX] - A100000670067000000000000D<CR><LF>
+01/01 01:26:40:<CR><LF>
+TX Now: A10000067006700000000000<CR><LF>
+<CR><LF>
+01/01 01:26:40: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 15:31:28.648 [RX] - - Port        2 <CR><LF>
+- Fcnt        86 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 15:32:26.250 [RX] - A100000671067100000000000D<CR><LF>
+01/01 01:27:41:<CR><LF>
+TX Now: A10000067106710000000000<CR><LF>
+<CR><LF>
+01/01 01:27:41: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 15:32:29.797 [RX] - - Port        2 <CR><LF>
+- Fcnt        87 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 15:33:27.393 [RX] - A100000672067200000000000D<CR><LF>
+01/01 01:28:42:<CR><LF>
+TX Now: A10000067206720000000000<CR><LF>
+<CR><LF>
+01/01 01:28:42: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 15:33:30.949 [RX] - - Port        2 <CR><LF>
+- Fcnt        88 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 15:34:28.540 [RX] - A100000673067300000000000D<CR><LF>
+01/01 01:29:43:<CR><LF>
+TX Now: A10000067306730000000000<CR><LF>
+<CR><LF>
+01/01 01:29:43: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 15:34:32.094 [RX] - - Port        2 <CR><LF>
+- Fcnt        89 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 15:35:29.689 [RX] - A100000674067400000000000D<CR><LF>
+01/01 01:30:44:<CR><LF>
+TX Now: A10000067406740000000000<CR><LF>
+<CR><LF>
+01/01 01:30:44: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 15:35:33.246 [RX] - - Port        2 <CR><LF>
+- Fcnt        90 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 15:36:30.835 [RX] - A100000675067500000000000D<CR><LF>
+01/01 01:31:46:<CR><LF>
+TX Now: A10000067506750000000000<CR><LF>
+<CR><LF>
+01/01 01:31:46: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 15:36:34.390 [RX] - - Port        2 <CR><LF>
+- Fcnt        91 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 15:37:31.983 [RX] - A100000676067600000000000D<CR><LF>
+01/01 01:32:47:<CR><LF>
+TX Now: A10000067606760000000000<CR><LF>
+<CR><LF>
+01/01 01:32:47: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 15:37:35.538 [RX] - - Port        2 <CR><LF>
+- Fcnt        92 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 15:38:33.131 [RX] - A100000677067700000000000D<CR><LF>
+01/01 01:33:48:<CR><LF>
+TX Now: A10000067706770000000000<CR><LF>
+<CR><LF>
+01/01 01:33:48: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 15:38:36.683 [RX] - - Port        2 <CR><LF>
+- Fcnt        93 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 15:39:34.272 [RX] - A100000678067800000000000D<CR><LF>
+01/01 01:34:49:<CR><LF>
+TX Now: A10000067806780000000000<CR><LF>
+<CR><LF>
+01/01 01:34:49: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 15:39:37.828 [RX] - - Port        2 <CR><LF>
+- Fcnt        94 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 15:40:35.421 [RX] - A100000679067900000000000D<CR><LF>
+01/01 01:35:50:<CR><LF>
+TX Now: A10000067906790000000000<CR><LF>
+<CR><LF>
+01/01 01:35:50: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 15:40:38.977 [RX] - - Port        2 <CR><LF>
+- Fcnt        95 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 15:41:36.577 [RX] - A10000067A067A00000000000D<CR><LF>
+01/01 01:36:51:<CR><LF>
+TX Now: A10000067A067A0000000000<CR><LF>
+<CR><LF>
+01/01 01:36:51: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 15:41:40.132 [RX] - - Port        2 <CR><LF>
+- Fcnt        96 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 15:42:37.735 [RX] - A10000067B067B00000000000D<CR><LF>
+01/01 01:37:53:<CR><LF>
+TX Now: A10000067B067B0000000000<CR><LF>
+<CR><LF>
+01/01 01:37:53: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 15:42:41.290 [RX] - - Port        2 <CR><LF>
+- Fcnt        97 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 15:43:26.454 [RX] - > Spreading Factor        12 <CR><LF>
+> Adaptive Data Rate      OFF <CR><LF>
+> Uplink Frame            Unconfirmed<CR><LF>
+> App Port number         2 <CR><LF>
+> AppSKey:                10:32:54:76:98:BA:DC:FE:01:23:45:67:89:AB:CD:EF<CR><LF>
+> NwkSKey:                01:23:45:67:89:AB:CD:EF:10:32:54:76:98:BA:DC:FE<CR><LF>
+> DevEui                  14:08:20:25:00:00:00:01<CR><LF>
+> DevAddr                 00:00:00:00<CR><LF>
+
+11/17/2025 15:43:26.787 [RX] - > Spreading Factor        12 <CR><LF>
+> Adaptive Data Rate      OFF <CR><LF>
+> Uplink Frame            Unconfirmed<CR><LF>
+> App Port number         2 <CR><LF>
+> AppSKey:                10:32:54:76:98:BA:DC:FE:01:23:45:67:89:AB:CD:EF<CR><LF>
+> NwkSKey:                01:23:45:67:89:AB:CD:EF:10:32:54:76:98:BA:DC:FE<CR><LF>
+> DevEui                  14:08:20:25:00:00:00:01<CR><LF>
+> DevAddr                 00:00:00:00<CR><LF>
+
+11/17/2025 15:43:27.070 [RX] - > Spreading Factor        12 <CR><LF>
+> Adaptive Data Rate      OFF <CR><LF>
+> Uplink Frame            Unconfirmed<CR><LF>
+> App Port number         2 <CR><LF>
+> AppSKey:                10:32:54:76:98:BA:DC:FE:01:23:45:67:89:AB:CD:EF<CR><LF>
+> NwkSKey:                01:23:45:67:89:AB:CD:EF:10:32:54:76:98:BA:DC:FE<CR><LF>
+> DevEui                  14:08:20:25:00:00:00:01<CR><LF>
+> DevAddr                 00:00:00:00<CR><LF>
+> Spreading Factor        12
+11/17/2025 15:43:27.170 [RX] -  <CR><LF>
+> Adaptive Data Rate      OFF <CR><LF>
+> Uplink Frame            Unconfirmed<CR><LF>
+> App Port number         2 <CR><LF>
+> AppSKey:                10:32:54:76:98:BA:DC:FE:01:23:45:67:89:AB:CD:EF<CR><LF>
+> NwkSKey:                01:23:45:67:89:AB:CD:EF:10:32:54:76:98:BA:DC:FE<CR><LF>
+> DevEui                  14:08:20:25:00:00:00:01<CR><LF>
+> DevAddr                 00:00:00:00<CR><LF>
+
+11/17/2025 15:43:27.569 [RX] - > Spreading Factor        12 <CR><LF>
+> Adaptive Data Rate      OFF <CR><LF>
+> Uplink Frame            Unconfirmed<CR><LF>
+> App Port number         2 <CR><LF>
+> AppSKey:                10:32:54:76:98:BA:DC:FE:01:23:45:67:89:AB:CD:EF<CR><LF>
+> NwkSKey:                01:23:45:67:89:AB:CD:EF:10:32:54:76:98:BA:DC:FE<CR><LF>
+> DevEui                  14:08:20:25:00:00:00:01<CR><LF>
+> DevAddr                 00:00:00:00<CR><LF>
+
+11/17/2025 15:43:28.099 [RX] - ctivation mode<CR><LF>
+
+11/17/2025 15:44:28.899 [RX] - > Spreading Factor        12 <CR><LF>
+> Adaptive Data Rate      OFF <CR><LF>
+> Uplink Frame            Unconfirmed<CR><LF>
+> App Port number         2 <CR><LF>
+> AppSKey:                10:32:54:76:98:BA:DC:FE:01:23:45:67:89:AB:CD:EF<CR><LF>
+> NwkSKey:                01:23:45:67:89:AB:CD:EF:10:32:54:76:98:BA:DC:FE<CR><LF>
+> DevEui                  14:08:20:25:00:00:00:01<CR><LF>
+> DevAddr                 00:00:00:00<CR><LF>
+
+11/17/2025 15:44:29.430 [RX] - ctivation mode<CR><LF>
+
+11/17/2025 15:44:32.474 [RX] - > Spreading Factor        12 <CR><LF>
+> Adaptive Data Rate      OFF <CR><LF>
+> Uplink Frame            Unconfirmed<CR><LF>
+> App Port number         2 <CR><LF>
+> AppSKey:                10:32:54:76:98:BA:DC:FE:01:23:45:67:89:AB:CD:EF<CR><LF>
+> NwkSKey:                01:23:45:67:89:AB:CD:EF:10:32:54:76:98:BA:DC:FE<CR><LF>
+> DevEui                  14:08:20:25:00:00:00:01<CR><LF>
+> DevAddr                 00:00:00:00<CR><LF>
+
+11/17/2025 15:44:33.005 [RX] - ctivation mode<CR><LF>
+
+11/17/2025 15:44:34.111 [RX] - A10000067C067C00000000000D<CR><LF>
+01/01 00:00:01:<CR><LF>
+TX Now: A10000067C067C0000000000<CR><LF>
+<CR><LF>
+01/01 00:00:01: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 15:44:37.669 [RX] - - Port        2 <CR><LF>
+- Fcnt        1 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 15:45:35.254 [RX] - A10000067D067D00000000000D<CR><LF>
+01/01 00:01:02:<CR><LF>
+TX Now: A10000067D067D0000000000<CR><LF>
+<CR><LF>
+01/01 00:01:02: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 15:45:38.809 [RX] - - Port        2 <CR><LF>
+- Fcnt        2 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 15:46:36.399 [RX] - A10000067E067E00000000000D<CR><LF>
+01/01 00:02:03:<CR><LF>
+TX Now: A10000067E067E0000000000<CR><LF>
+<CR><LF>
+01/01 00:02:03: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 15:46:39.954 [RX] - - Port        2 <CR><LF>
+- Fcnt        3 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 15:47:37.544 [RX] - A10000067F067F00000000000D<CR><LF>
+01/01 00:03:05:<CR><LF>
+TX Now: A10000067F067F0000000000<CR><LF>
+<CR><LF>
+01/01 00:03:05: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 15:47:41.100 [RX] - - Port        2 <CR><LF>
+- Fcnt        4 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 15:48:38.689 [RX] - A100000680068000000000000D<CR><LF>
+01/01 00:04:06:<CR><LF>
+TX Now: A10000068006800000000000<CR><LF>
+<CR><LF>
+01/01 00:04:06: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 15:48:42.245 [RX] - - Port        2 <CR><LF>
+- Fcnt        5 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 15:49:39.842 [RX] - A100000681068100000000000D<CR><LF>
+01/01 00:05:07:<CR><LF>
+TX Now: A10000068106810000000000<CR><LF>
+<CR><LF>
+01/01 00:05:07: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 15:49:43.397 [RX] - - Port        2 <CR><LF>
+- Fcnt        6 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 15:50:40.998 [RX] - A100000682068200000000000D<CR><LF>
+01/01 00:06:08:<CR><LF>
+TX Now: A10000068206820000000000<CR><LF>
+<CR><LF>
+01/01 00:06:08: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 15:50:44.554 [RX] - - Port        2 <CR><LF>
+- Fcnt        7 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 15:51:42.155 [RX] - A100000683068300000000000D<CR><LF>
+01/01 00:07:09:<CR><LF>
+TX Now: A10000068306830000000000<CR><LF>
+<CR><LF>
+01/01 00:07:09: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 15:51:45.710 [RX] - - Port        2 <CR><LF>
+- Fcnt        8 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 15:52:43.311 [RX] - A100000684068400000000000D<CR><LF>
+01/01 00:08:10:<CR><LF>
+TX Now: A10000068406840000000000<CR><LF>
+<CR><LF>
+01/01 00:08:10: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 15:52:46.866 [RX] - - Port        2 <CR><LF>
+- Fcnt        9 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 15:53:44.462 [RX] - A100000685068500000000000D<CR><LF>
+01/01 00:09:12:<CR><LF>
+TX Now: A10000068506850000000000<CR><LF>
+<CR><LF>
+01/01 00:09:12: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 15:53:48.023 [RX] - - Port        2 <CR><LF>
+- Fcnt        10 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 15:54:45.605 [RX] - A100000686068600000000000D<CR><LF>
+01/01 00:10:13:<CR><LF>
+TX Now: A10000068606860000000000<CR><LF>
+<CR><LF>
+01/01 00:10:13: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 15:54:49.160 [RX] - - Port        2 <CR><LF>
+- Fcnt        11 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 15:55:46.745 [RX] - A100000687068700000000000D<CR><LF>
+01/01 00:11:14:<CR><LF>
+TX Now: A10000068706870000000000<CR><LF>
+<CR><LF>
+01/01 00:11:14: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 15:55:50.301 [RX] - - Port        2 <CR><LF>
+- Fcnt        12 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 15:56:47.891 [RX] - A100000688068800000000000D<CR><LF>
+01/01 00:12:15:<CR><LF>
+TX Now: A10000068806880000000000<CR><LF>
+<CR><LF>
+01/01 00:12:15: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 15:56:51.447 [RX] - - Port        2 <CR><LF>
+- Fcnt        13 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 15:57:49.039 [RX] - A100000689068900000000000D<CR><LF>
+01/01 00:13:16:<CR><LF>
+TX Now: A10000068906890000000000<CR><LF>
+<CR><LF>
+01/01 00:13:16: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 15:57:52.594 [RX] - - Port        2 <CR><LF>
+- Fcnt        14 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 15:58:50.190 [RX] - A10000068A068A00000000000D<CR><LF>
+01/01 00:14:17:<CR><LF>
+TX Now: A10000068A068A0000000000<CR><LF>
+<CR><LF>
+01/01 00:14:17: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 15:58:53.746 [RX] - - Port        2 <CR><LF>
+- Fcnt        15 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 15:59:51.346 [RX] - A10000068B068B00000000000D<CR><LF>
+01/01 00:15:19:<CR><LF>
+TX Now: A10000068B068B0000000000<CR><LF>
+<CR><LF>
+01/01 00:15:19: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 15:59:54.902 [RX] - - Port        2 <CR><LF>
+- Fcnt        16 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 16:00:52.491 [RX] - A10000068C068C00000000000D<CR><LF>
+01/01 00:16:20:<CR><LF>
+TX Now: A10000068C068C0000000000<CR><LF>
+<CR><LF>
+01/01 00:16:20: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 16:00:56.047 [RX] - - Port        2 <CR><LF>
+- Fcnt        17 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 16:01:53.637 [RX] - A10000068D068D00000000000D<CR><LF>
+01/01 00:17:21:<CR><LF>
+TX Now: A10000068D068D0000000000<CR><LF>
+<CR><LF>
+01/01 00:17:21: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 16:01:57.192 [RX] - - Port        2 <CR><LF>
+- Fcnt        18 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 16:02:54.775 [RX] - A10000068E068E00000000000D<CR><LF>
+01/01 00:18:22:<CR><LF>
+TX Now: A10000068E068E0000000000<CR><LF>
+<CR><LF>
+01/01 00:18:22: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 16:02:58.330 [RX] - - Port        2 <CR><LF>
+- Fcnt        19 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 16:03:55.923 [RX] - A10000068F068F00000000000D<CR><LF>
+01/01 00:19:23:<CR><LF>
+TX Now: A10000068F068F0000000000<CR><LF>
+<CR><LF>
+01/01 00:19:23: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 16:03:59.479 [RX] - - Port        2 <CR><LF>
+- Fcnt        20 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 16:04:57.067 [RX] - A100000690069000000000000D<CR><LF>
+01/01 00:20:24:<CR><LF>
+TX Now: A10000069006900000000000<CR><LF>
+<CR><LF>
+01/01 00:20:24: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 16:05:00.623 [RX] - - Port        2 <CR><LF>
+- Fcnt        21 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 16:05:58.214 [RX] - A100000691069100000000000D<CR><LF>
+01/01 00:21:26:<CR><LF>
+TX Now: A10000069106910000000000<CR><LF>
+<CR><LF>
+01/01 00:21:26: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 16:06:01.769 [RX] - - Port        2 <CR><LF>
+- Fcnt        22 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 16:06:59.361 [RX] - A100000692069200000000000D<CR><LF>
+01/01 00:22:27:<CR><LF>
+TX Now: A10000069206920000000000<CR><LF>
+<CR><LF>
+01/01 00:22:27: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 16:07:02.916 [RX] - - Port        2 <CR><LF>
+- Fcnt        23 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 16:08:00.500 [RX] - A100000693069300000000000D<CR><LF>
+01/01 00:23:28:<CR><LF>
+TX Now: A10000069306930000000000<CR><LF>
+<CR><LF>
+01/01 00:23:28: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 16:08:04.055 [RX] - - Port        2 <CR><LF>
+- Fcnt        24 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 16:09:01.631 [RX] - A100000694069400000000000D<CR><LF>
+01/01 00:24:29:<CR><LF>
+TX Now: A10000069406940000000000<CR><LF>
+<CR><LF>
+01/01 00:24:29: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 16:09:05.187 [RX] - - Port        2 <CR><LF>
+- Fcnt        25 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 16:10:02.766 [RX] - A100000695069500000000000D<CR><LF>
+01/01 00:25:30:<CR><LF>
+TX Now: A10000069506950000000000<CR><LF>
+<CR><LF>
+01/01 00:25:30: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 16:10:06.322 [RX] - - Port        2 <CR><LF>
+- Fcnt        26 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 16:11:03.908 [RX] - A100000696069600000000000D<CR><LF>
+01/01 00:26:31:<CR><LF>
+TX Now: A10000069606960000000000<CR><LF>
+<CR><LF>
+01/01 00:26:31: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 16:11:07.464 [RX] - - Port        2 <CR><LF>
+- Fcnt        27 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 16:12:05.044 [RX] - A100000697069700000000000D<CR><LF>
+01/01 00:27:32:<CR><LF>
+TX Now: A10000069706970000000000<CR><LF>
+<CR><LF>
+01/01 00:27:32: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 16:12:08.599 [RX] - - Port        2 <CR><LF>
+- Fcnt        28 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 16:13:06.185 [RX] - A100000698069800000000000D<CR><LF>
+01/01 00:28:34:<CR><LF>
+TX Now: A10000069806980000000000<CR><LF>
+<CR><LF>
+01/01 00:28:34: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 16:13:09.746 [RX] - - Port        2 <CR><LF>
+- Fcnt        29 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 16:14:07.334 [RX] - A100000699069900000000000D<CR><LF>
+01/01 00:29:35:<CR><LF>
+TX Now: A10000069906990000000000<CR><LF>
+<CR><LF>
+01/01 00:29:35: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 16:14:10.890 [RX] - - Port        2 <CR><LF>
+- Fcnt        30 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 16:15:08.488 [RX] - A10000069A069A00000000000D<CR><LF>
+01/01 00:30:36:<CR><LF>
+TX Now: A10000069A069A0000000000<CR><LF>
+<CR><LF>
+01/01 00:30:36: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 16:15:12.043 [RX] - - Port        2 <CR><LF>
+- Fcnt        31 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 16:16:09.647 [RX] - A10000069B069B00000000000D<CR><LF>
+01/01 00:31:37:<CR><LF>
+TX Now: A10000069B069B0000000000<CR><LF>
+<CR><LF>
+01/01 00:31:37: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 16:16:13.205 [RX] - - Port        2 <CR><LF>
+- Fcnt        32 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 16:17:10.795 [RX] - A10000069C069C00000000000D<CR><LF>
+01/01 00:32:38:<CR><LF>
+TX Now: A10000069C069C0000000000<CR><LF>
+<CR><LF>
+01/01 00:32:38: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 16:17:14.367 [RX] - - Port        2 <CR><LF>
+- Fcnt        33 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 16:18:11.949 [RX] - A10000069D069D00000000000D<CR><LF>
+01/01 00:33:39:<CR><LF>
+TX Now: A10000069D069D0000000000<CR><LF>
+<CR><LF>
+01/01 00:33:39: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 16:18:15.504 [RX] - - Port        2 <CR><LF>
+- Fcnt        34 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 16:19:13.104 [RX] - A10000069E069E00000000000D<CR><LF>
+01/01 00:34:41:<CR><LF>
+TX Now: A10000069E069E0000000000<CR><LF>
+<CR><LF>
+01/01 00:34:41: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 16:19:16.659 [RX] - - Port        2 <CR><LF>
+- Fcnt        35 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 16:20:14.253 [RX] - A10000069F069F00000000000D<CR><LF>
+01/01 00:35:42:<CR><LF>
+TX Now: A10000069F069F0000000000<CR><LF>
+<CR><LF>
+01/01 00:35:42: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 16:20:17.810 [RX] - - Port        2 <CR><LF>
+- Fcnt        36 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 16:21:15.402 [RX] - A1000006A006A000000000000D<CR><LF>
+01/01 00:36:43:<CR><LF>
+TX Now: A1000006A006A00000000000<CR><LF>
+<CR><LF>
+01/01 00:36:43: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 16:21:18.957 [RX] - - Port        2 <CR><LF>
+- Fcnt        37 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 16:22:16.557 [RX] - A1000006A106A100000000000D<CR><LF>
+01/01 00:37:44:<CR><LF>
+TX Now: A1000006A106A10000000000<CR><LF>
+<CR><LF>
+01/01 00:37:44: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 16:22:20.112 [RX] - - Port        2 <CR><LF>
+- Fcnt        38 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 16:23:17.707 [RX] - A1000006A206A200000000000D<CR><LF>
+01/01 00:38:45:<CR><LF>
+TX Now: A1000006A206A20000000000<CR><LF>
+<CR><LF>
+01/01 00:38:45: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 16:23:21.262 [RX] - - Port        2 <CR><LF>
+- Fcnt        39 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 16:24:18.855 [RX] - A1000006A306A300000000000D<CR><LF>
+01/01 00:39:46:<CR><LF>
+TX Now: A1000006A306A30000000000<CR><LF>
+<CR><LF>
+01/01 00:39:46: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 16:24:22.411 [RX] - - Port        2 <CR><LF>
+- Fcnt        40 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 16:25:19.997 [RX] - A1000006A406A400000000000D<CR><LF>
+01/01 00:40:48:<CR><LF>
+TX Now: A1000006A406A40000000000<CR><LF>
+<CR><LF>
+01/01 00:40:48: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 16:25:23.553 [RX] - - Port        2 <CR><LF>
+- Fcnt        41 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 16:26:21.135 [RX] - A1000006A506A500000000000D<CR><LF>
+01/01 00:41:49:<CR><LF>
+TX Now: A1000006A506A50000000000<CR><LF>
+<CR><LF>
+01/01 00:41:49: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 16:26:24.690 [RX] - - Port        2 <CR><LF>
+- Fcnt        42 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 16:27:22.285 [RX] - A1000006A606A600000000000D<CR><LF>
+01/01 00:42:50:<CR><LF>
+TX Now: A1000006A606A60000000000<CR><LF>
+<CR><LF>
+01/01 00:42:50: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 16:27:25.840 [RX] - - Port        2 <CR><LF>
+- Fcnt        43 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 16:28:23.432 [RX] - A1000006A706A700000000000D<CR><LF>
+01/01 00:43:51:<CR><LF>
+TX Now: A1000006A706A70000000000<CR><LF>
+<CR><LF>
+01/01 00:43:51: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 16:28:26.987 [RX] - - Port        2 <CR><LF>
+- Fcnt        44 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 16:29:24.580 [RX] - A1000006A806A800000000000D<CR><LF>
+01/01 00:44:52:<CR><LF>
+TX Now: A1000006A806A80000000000<CR><LF>
+<CR><LF>
+01/01 00:44:52: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 16:29:28.136 [RX] - - Port        2 <CR><LF>
+- Fcnt        45 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 16:30:25.726 [RX] - A1000006A906A900000000000D<CR><LF>
+01/01 00:45:53:<CR><LF>
+TX Now: A1000006A906A90000000000<CR><LF>
+<CR><LF>
+01/01 00:45:53: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 16:30:29.281 [RX] - - Port        2 <CR><LF>
+- Fcnt        46 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 16:31:26.871 [RX] - A1000006AA06AA00000000000D<CR><LF>
+01/01 00:46:55:<CR><LF>
+TX Now: A1000006AA06AA0000000000<CR><LF>
+<CR><LF>
+01/01 00:46:55: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 16:31:30.426 [RX] - - Port        2 <CR><LF>
+- Fcnt        47 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 16:32:28.010 [RX] - A1000006AB06AB00000000000D<CR><LF>
+01/01 00:47:56:<CR><LF>
+TX Now: A1000006AB06AB0000000000<CR><LF>
+<CR><LF>
+01/01 00:47:56: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 16:32:31.565 [RX] - - Port        2 <CR><LF>
+- Fcnt        48 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 16:33:29.151 [RX] - A1000006AC06AC00000000000D<CR><LF>
+01/01 00:48:57:<CR><LF>
+TX Now: A1000006AC06AC0000000000<CR><LF>
+<CR><LF>
+01/01 00:48:57: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 16:33:32.791 [RX] - - Port        2 <CR><LF>
+- Fcnt        49 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 16:34:30.286 [RX] - A1000006AD06AD00000000000D<CR><LF>
+01/01 00:49:58:<CR><LF>
+TX Now: A1000006AD06AD0000000000<CR><LF>
+<CR><LF>
+01/01 00:49:58: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 16:34:33.841 [RX] - - Port        2 <CR><LF>
+- Fcnt        50 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 16:35:31.421 [RX] - A1000006AE06AE00000000000D<CR><LF>
+01/01 00:50:59:<CR><LF>
+TX Now: A1000006AE06AE0000000000<CR><LF>
+<CR><LF>
+01/01 00:50:59: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 16:35:34.976 [RX] - - Port        2 <CR><LF>
+- Fcnt        51 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 16:36:32.557 [RX] - A1000006AF06AF00000000000D<CR><LF>
+01/01 00:52:00:<CR><LF>
+TX Now: A1000006AF06AF0000000000<CR><LF>
+<CR><LF>
+01/01 00:52:00: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 16:36:36.112 [RX] - - Port        2 <CR><LF>
+- Fcnt        52 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 16:37:33.702 [RX] - A1000006B006B000000000000D<CR><LF>
+01/01 00:53:01:<CR><LF>
+TX Now: A1000006B006B00000000000<CR><LF>
+<CR><LF>
+01/01 00:53:01: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 16:37:37.257 [RX] - - Port        2 <CR><LF>
+- Fcnt        53 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 16:38:34.845 [RX] - A1000006B106B100000000000D<CR><LF>
+01/01 00:54:03:<CR><LF>
+TX Now: A1000006B106B10000000000<CR><LF>
+<CR><LF>
+01/01 00:54:03: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 16:38:38.401 [RX] - - Port        2 <CR><LF>
+- Fcnt        54 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 16:39:35.991 [RX] - A1000006B206B200000000000D<CR><LF>
+01/01 00:55:04:<CR><LF>
+TX Now: A1000006B206B20000000000<CR><LF>
+<CR><LF>
+01/01 00:55:04: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 16:39:39.545 [RX] - - Port        2 <CR><LF>
+- Fcnt        55 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 16:40:37.189 [RX] - A1000006B306B300000000000D<CR><LF>
+01/01 00:56:05:<CR><LF>
+TX Now: A1000006B306B30000000000<CR><LF>
+<CR><LF>
+01/01 00:56:05: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 16:40:40.691 [RX] - - Port        2 <CR><LF>
+- Fcnt        56 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 16:41:38.283 [RX] - A1000006B406B400000000000D<CR><LF>
+01/01 00:57:06:<CR><LF>
+TX Now: A1000006B406B40000000000<CR><LF>
+<CR><LF>
+01/01 00:57:06: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 16:41:41.839 [RX] - - Port        2 <CR><LF>
+- Fcnt        57 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 16:42:39.425 [RX] - A1000006B506B500000000000D<CR><LF>
+01/01 00:58:07:<CR><LF>
+TX Now: A1000006B506B50000000000<CR><LF>
+<CR><LF>
+01/01 00:58:07: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 16:42:42.981 [RX] - - Port        2 <CR><LF>
+- Fcnt        58 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 16:43:40.577 [RX] - A1000006B606B600000000000D<CR><LF>
+01/01 00:59:08:<CR><LF>
+TX Now: A1000006B606B60000000000<CR><LF>
+<CR><LF>
+01/01 00:59:08: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 16:43:44.132 [RX] - - Port        2 <CR><LF>
+- Fcnt        59 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 16:44:41.726 [RX] - A1000006B706B700000000000D<CR><LF>
+01/01 01:00:10:<CR><LF>
+TX Now: A1000006B706B70000000000<CR><LF>
+<CR><LF>
+01/01 01:00:10: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 16:44:45.281 [RX] - - Port        2 <CR><LF>
+- Fcnt        60 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 16:45:42.880 [RX] - A1000006B806B800000000000D<CR><LF>
+01/01 01:01:11:<CR><LF>
+TX Now: A1000006B806B80000000000<CR><LF>
+<CR><LF>
+01/01 01:01:11: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 16:45:46.435 [RX] - - Port        2 <CR><LF>
+- Fcnt        61 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 16:46:44.021 [RX] - A1000006B906B900000000000D<CR><LF>
+01/01 01:02:12:<CR><LF>
+TX Now: A1000006B906B90000000000<CR><LF>
+<CR><LF>
+01/01 01:02:12: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 16:46:47.577 [RX] - - Port        2 <CR><LF>
+- Fcnt        62 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 16:47:45.152 [RX] - A1000006BA06BA00000000000D<CR><LF>
+01/01 01:03:13:<CR><LF>
+TX Now: A1000006BA06BA0000000000<CR><LF>
+<CR><LF>
+01/01 01:03:13: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 16:47:48.708 [RX] - - Port        2 <CR><LF>
+- Fcnt        63 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 16:48:46.286 [RX] - A1000006BB06BB00000000000D<CR><LF>
+01/01 01:04:14:<CR><LF>
+TX Now: A1000006BB06BB0000000000<CR><LF>
+<CR><LF>
+01/01 01:04:14: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 16:48:49.842 [RX] - - Port        2 <CR><LF>
+- Fcnt        64 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 16:49:47.421 [RX] - A1000006BC06BC00000000000D<CR><LF>
+01/01 01:05:15:<CR><LF>
+TX Now: A1000006BC06BC0000000000<CR><LF>
+<CR><LF>
+01/01 01:05:15: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 16:49:50.976 [RX] - - Port        2 <CR><LF>
+- Fcnt        65 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 16:50:48.555 [RX] - A1000006BD06BD00000000000D<CR><LF>
+01/01 01:06:16:<CR><LF>
+TX Now: A1000006BD06BD0000000000<CR><LF>
+<CR><LF>
+01/01 01:06:16: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 16:50:52.111 [RX] - - Port        2 <CR><LF>
+- Fcnt        66 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 16:51:49.696 [RX] - A1000006BE06BE00000000000D<CR><LF>
+01/01 01:07:18:<CR><LF>
+TX Now: A1000006BE06BE0000000000<CR><LF>
+<CR><LF>
+01/01 01:07:18: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 16:51:53.251 [RX] - - Port        2 <CR><LF>
+- Fcnt        67 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 16:52:50.841 [RX] - A1000006BF06BF00000000000D<CR><LF>
+01/01 01:08:19:<CR><LF>
+TX Now: A1000006BF06BF0000000000<CR><LF>
+<CR><LF>
+01/01 01:08:19: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 16:52:54.396 [RX] - - Port        2 <CR><LF>
+- Fcnt        68 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 16:53:51.978 [RX] - A1000006C006C000000000000D<CR><LF>
+01/01 01:09:20:<CR><LF>
+TX Now: A1000006C006C00000000000<CR><LF>
+<CR><LF>
+01/01 01:09:20: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 16:53:55.533 [RX] - - Port        2 <CR><LF>
+- Fcnt        69 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 16:54:53.110 [RX] - A1000006C106C100000000000D<CR><LF>
+01/01 01:10:21:<CR><LF>
+TX Now: A1000006C106C10000000000<CR><LF>
+<CR><LF>
+01/01 01:10:21: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 16:54:56.665 [RX] - - Port        2 <CR><LF>
+- Fcnt        70 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 16:55:54.250 [RX] - A1000006C206C200000000000D<CR><LF>
+01/01 01:11:22:<CR><LF>
+TX Now: A1000006C206C20000000000<CR><LF>
+<CR><LF>
+01/01 01:11:22: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 16:55:57.806 [RX] - - Port        2 <CR><LF>
+- Fcnt        71 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 16:56:55.394 [RX] - A1000006C306C300000000000D<CR><LF>
+01/01 01:12:23:<CR><LF>
+TX Now: A1000006C306C30000000000<CR><LF>
+<CR><LF>
+01/01 01:12:23: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 16:56:58.950 [RX] - - Port        2 <CR><LF>
+- Fcnt        72 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 16:57:56.547 [RX] - A1000006C406C400000000000D<CR><LF>
+01/01 01:13:25:<CR><LF>
+TX Now: A1000006C406C40000000000<CR><LF>
+<CR><LF>
+01/01 01:13:25: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 16:58:00.102 [RX] - - Port        2 <CR><LF>
+- Fcnt        73 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 16:58:57.697 [RX] - A1000006C506C500000000000D<CR><LF>
+01/01 01:14:26:<CR><LF>
+TX Now: A1000006C506C50000000000<CR><LF>
+<CR><LF>
+01/01 01:14:26: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 16:59:01.252 [RX] - - Port        2 <CR><LF>
+- Fcnt        74 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 16:59:58.849 [RX] - A1000006C606C600000000000D<CR><LF>
+01/01 01:15:27:<CR><LF>
+TX Now: A1000006C606C60000000000<CR><LF>
+<CR><LF>
+01/01 01:15:27: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 17:00:02.405 [RX] - - Port        2 <CR><LF>
+- Fcnt        75 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 17:01:00.004 [RX] - A1000006C706C700000000000D<CR><LF>
+01/01 01:16:28:<CR><LF>
+TX Now: A1000006C706C70000000000<CR><LF>
+<CR><LF>
+01/01 01:16:28: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 17:01:03.560 [RX] - - Port        2 <CR><LF>
+- Fcnt        76 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 17:02:01.151 [RX] - A1000006C806C800000000000D<CR><LF>
+01/01 01:17:29:<CR><LF>
+TX Now: A1000006C806C80000000000<CR><LF>
+<CR><LF>
+01/01 01:17:29: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 17:02:04.707 [RX] - - Port        2 <CR><LF>
+- Fcnt        77 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 17:03:02.298 [RX] - A1000006C906C900000000000D<CR><LF>
+01/01 01:18:30:<CR><LF>
+TX Now: A1000006C906C90000000000<CR><LF>
+<CR><LF>
+01/01 01:18:30: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 17:03:05.853 [RX] - - Port        2 <CR><LF>
+- Fcnt        78 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 17:04:03.462 [RX] - A1000006CA06CA00000000000D<CR><LF>
+01/01 01:19:32:<CR><LF>
+TX Now: A1000006CA06CA0000000000<CR><LF>
+<CR><LF>
+01/01 01:19:32: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 17:04:07.011 [RX] - - Port        2 <CR><LF>
+- Fcnt        79 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 17:05:04.604 [RX] - A1000006CB06CB00000000000D<CR><LF>
+01/01 01:20:33:<CR><LF>
+TX Now: A1000006CB06CB0000000000<CR><LF>
+<CR><LF>
+01/01 01:20:33: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 17:05:08.159 [RX] - - Port        2 <CR><LF>
+- Fcnt        80 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 17:06:05.743 [RX] - A1000006CC06CC00000000000D<CR><LF>
+01/01 01:21:34:<CR><LF>
+TX Now: A1000006CC06CC0000000000<CR><LF>
+<CR><LF>
+01/01 01:21:34: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 17:06:09.298 [RX] - - Port        2 <CR><LF>
+- Fcnt        81 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 17:07:06.890 [RX] - A1000006CD06CD00000000000D<CR><LF>
+01/01 01:22:35:<CR><LF>
+TX Now: A1000006CD06CD0000000000<CR><LF>
+<CR><LF>
+01/01 01:22:35: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 17:07:10.445 [RX] - - Port        2 <CR><LF>
+- Fcnt        82 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 17:08:08.038 [RX] - A1000006CE06CE00000000000D<CR><LF>
+01/01 01:23:36:<CR><LF>
+TX Now: A1000006CE06CE0000000000<CR><LF>
+<CR><LF>
+01/01 01:23:36: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 17:08:11.594 [RX] - - Port        2 <CR><LF>
+- Fcnt        83 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 17:09:09.198 [RX] - A1000006CF06CF00000000000D<CR><LF>
+01/01 01:24:37:<CR><LF>
+TX Now: A1000006CF06CF0000000000<CR><LF>
+<CR><LF>
+01/01 01:24:37: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 17:09:12.751 [RX] - - Port        2 <CR><LF>
+- Fcnt        84 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 17:10:10.346 [RX] - A1000006D006D000000000000D<CR><LF>
+01/01 01:25:39:<CR><LF>
+TX Now: A1000006D006D00000000000<CR><LF>
+<CR><LF>
+01/01 01:25:39: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 17:10:13.901 [RX] - - Port        2 <CR><LF>
+- Fcnt        85 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 17:11:11.497 [RX] - A1000006D106D100000000000D<CR><LF>
+01/01 01:26:40:<CR><LF>
+TX Now: A1000006D106D10000000000<CR><LF>
+<CR><LF>
+01/01 01:26:40: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 17:11:15.053 [RX] - - Port        2 <CR><LF>
+- Fcnt        86 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 17:12:12.650 [RX] - A1000006D206D200000000000D<CR><LF>
+01/01 01:27:41:<CR><LF>
+TX Now: A1000006D206D20000000000<CR><LF>
+<CR><LF>
+01/01 01:27:41: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 17:12:16.206 [RX] - - Port        2 <CR><LF>
+- Fcnt        87 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 17:13:13.798 [RX] - A1000006D306D300000000000D<CR><LF>
+01/01 01:28:42:<CR><LF>
+TX Now: A1000006D306D30000000000<CR><LF>
+<CR><LF>
+01/01 01:28:42: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 17:13:17.353 [RX] - - Port        2 <CR><LF>
+- Fcnt        88 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 17:14:14.948 [RX] - A1000006D406D400000000000D<CR><LF>
+01/01 01:29:43:<CR><LF>
+TX Now: A1000006D406D40000000000<CR><LF>
+<CR><LF>
+01/01 01:29:43: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 17:14:18.503 [RX] - - Port        2 <CR><LF>
+- Fcnt        89 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 17:15:16.097 [RX] - A1000006D506D500000000000D<CR><LF>
+01/01 01:30:44:<CR><LF>
+TX Now: A1000006D506D50000000000<CR><LF>
+<CR><LF>
+01/01 01:30:44: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 17:15:19.652 [RX] - - Port        2 <CR><LF>
+- Fcnt        90 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 17:16:17.253 [RX] - A1000006D606D600000000000D<CR><LF>
+01/01 01:31:46:<CR><LF>
+TX Now: A1000006D606D60000000000<CR><LF>
+<CR><LF>
+01/01 01:31:46: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 17:16:20.808 [RX] - - Port        2 <CR><LF>
+- Fcnt        91 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 17:17:18.414 [RX] - A1000006D706D700000000000D<CR><LF>
+01/01 01:32:47:<CR><LF>
+TX Now: A1000006D706D70000000000<CR><LF>
+<CR><LF>
+01/01 01:32:47: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 17:17:21.969 [RX] - - Port        2 <CR><LF>
+- Fcnt        92 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 17:18:19.564 [RX] - A1000006D806D800000000000D<CR><LF>
+01/01 01:33:48:<CR><LF>
+TX Now: A1000006D806D80000000000<CR><LF>
+<CR><LF>
+01/01 01:33:48: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 17:18:23.119 [RX] - - Port        2 <CR><LF>
+- Fcnt        93 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 17:19:20.730 [RX] - A1000006D906D900000000000D<CR><LF>
+01/01 01:34:49:<CR><LF>
+TX Now: A1000006D906D90000000000<CR><LF>
+<CR><LF>
+01/01 01:34:49: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 17:19:24.270 [RX] - - Port        2 <CR><LF>
+- Fcnt        94 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 17:20:21.866 [RX] - A1000006DA06DA00000000000D<CR><LF>
+01/01 01:35:50:<CR><LF>
+TX Now: A1000006DA06DA0000000000<CR><LF>
+<CR><LF>
+01/01 01:35:50: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 17:20:25.422 [RX] - - Port        2 <CR><LF>
+- Fcnt        95 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 17:21:23.023 [RX] - A1000006DB06DB00000000000D<CR><LF>
+01/01 01:36:51:<CR><LF>
+TX Now: A1000006DB06DB0000000000<CR><LF>
+<CR><LF>
+01/01 01:36:51: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 17:21:26.580 [RX] - - Port        2 <CR><LF>
+- Fcnt        96 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 17:22:24.175 [RX] - A1000006DC06DC00000000000D<CR><LF>
+01/01 01:37:53:<CR><LF>
+TX Now: A1000006DC06DC0000000000<CR><LF>
+<CR><LF>
+01/01 01:37:53: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 17:22:27.740 [RX] - - Port        2 <CR><LF>
+- Fcnt        97 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 17:23:25.337 [RX] - A1000006DD06DD00000000000D<CR><LF>
+01/01 01:38:54:<CR><LF>
+TX Now: A1000006DD06DD0000000000<CR><LF>
+<CR><LF>
+01/01 01:38:54: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 17:23:28.892 [RX] - - Port        2 <CR><LF>
+- Fcnt        98 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 17:24:26.493 [RX] - A1000006DE06DE00000000000D<CR><LF>
+01/01 01:39:55:<CR><LF>
+TX Now: A1000006DE06DE0000000000<CR><LF>
+<CR><LF>
+01/01 01:39:55: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 17:24:30.048 [RX] - - Port        2 <CR><LF>
+- Fcnt        99 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 17:25:27.650 [RX] - A1000006DF06DF00000000000D<CR><LF>
+01/01 01:40:56:<CR><LF>
+TX Now: A1000006DF06DF0000000000<CR><LF>
+<CR><LF>
+01/01 01:40:56: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 17:25:31.205 [RX] - - Port        2 <CR><LF>
+- Fcnt        100 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 17:26:28.810 [RX] - A1000006E006E000000000000D<CR><LF>
+01/01 01:41:57:<CR><LF>
+TX Now: A1000006E006E00000000000<CR><LF>
+<CR><LF>
+01/01 01:41:57: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 17:26:32.367 [RX] - - Port        2 <CR><LF>
+- Fcnt        101 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 17:27:29.965 [RX] - A1000006E106E100000000000D<CR><LF>
+01/01 01:42:58:<CR><LF>
+TX Now: A1000006E106E10000000000<CR><LF>
+<CR><LF>
+01/01 01:42:58: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 17:27:33.520 [RX] - - Port        2 <CR><LF>
+- Fcnt        102 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 17:28:31.116 [RX] - A1000006E206E200000000000D<CR><LF>
+01/01 01:44:00:<CR><LF>
+TX Now: A1000006E206E20000000000<CR><LF>
+<CR><LF>
+01/01 01:44:00: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 17:28:34.672 [RX] - - Port        2 <CR><LF>
+- Fcnt        103 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 17:29:32.269 [RX] - A1000006E306E300000000000D<CR><LF>
+01/01 01:45:01:<CR><LF>
+TX Now: A1000006E306E30000000000<CR><LF>
+<CR><LF>
+01/01 01:45:01: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 17:29:35.825 [RX] - - Port        2 <CR><LF>
+- Fcnt        104 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 17:30:33.420 [RX] - A1000006E406E400000000000D<CR><LF>
+01/01 01:46:02:<CR><LF>
+TX Now: A1000006E406E40000000000<CR><LF>
+<CR><LF>
+01/01 01:46:02: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 17:30:36.975 [RX] - - Port        2 <CR><LF>
+- Fcnt        105 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 17:31:34.565 [RX] - A1000006E506E500000000000D<CR><LF>
+01/01 01:47:03:<CR><LF>
+TX Now: A1000006E506E50000000000<CR><LF>
+<CR><LF>
+01/01 01:47:03: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 17:31:38.120 [RX] - - Port        2 <CR><LF>
+- Fcnt        106 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 17:32:35.711 [RX] - A1000006E606E600000000000D<CR><LF>
+01/01 01:48:04:<CR><LF>
+TX Now: A1000006E606E60000000000<CR><LF>
+<CR><LF>
+01/01 01:48:04: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 17:32:39.266 [RX] - - Port        2 <CR><LF>
+- Fcnt        107 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 17:33:36.864 [RX] - A1000006E706E700000000000D<CR><LF>
+01/01 01:49:05:<CR><LF>
+TX Now: A1000006E706E70000000000<CR><LF>
+<CR><LF>
+01/01 01:49:05: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 17:33:40.415 [RX] - - Port        2 <CR><LF>
+- Fcnt        108 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 17:34:38.018 [RX] - A1000006E806E800000000000D<CR><LF>
+01/01 01:50:07:<CR><LF>
+TX Now: A1000006E806E80000000000<CR><LF>
+<CR><LF>
+01/01 01:50:07: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 17:34:41.564 [RX] - - Port        2 <CR><LF>
+- Fcnt        109 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 17:35:39.155 [RX] - A1000006E906E900000000000D<CR><LF>
+01/01 01:51:08:<CR><LF>
+TX Now: A1000006E906E90000000000<CR><LF>
+<CR><LF>
+01/01 01:51:08: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 17:35:42.709 [RX] - - Port        2 <CR><LF>
+- Fcnt        110 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 17:36:40.300 [RX] - A1000006EA06EA00000000000D<CR><LF>
+01/01 01:52:09:<CR><LF>
+TX Now: A1000006EA06EA0000000000<CR><LF>
+<CR><LF>
+01/01 01:52:09: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 17:36:43.851 [RX] - - Port        2 <CR><LF>
+- Fcnt        111 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 17:37:41.444 [RX] - A1000006EB06EB00000000000D<CR><LF>
+01/01 01:53:10:<CR><LF>
+TX Now: A1000006EB06EB0000000000<CR><LF>
+<CR><LF>
+01/01 01:53:10: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 17:37:44.999 [RX] - - Port        2 <CR><LF>
+- Fcnt        112 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 17:38:42.591 [RX] - A1000006EC06EC00000000000D<CR><LF>
+01/01 01:54:11:<CR><LF>
+TX Now: A1000006EC06EC0000000000<CR><LF>
+<CR><LF>
+01/01 01:54:11: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 17:38:46.146 [RX] - - Port        2 <CR><LF>
+- Fcnt        113 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 17:39:43.747 [RX] - A1000006ED06ED00000000000D<CR><LF>
+01/01 01:55:12:<CR><LF>
+TX Now: A1000006ED06ED0000000000<CR><LF>
+<CR><LF>
+01/01 01:55:12: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 17:39:47.304 [RX] - - Port        2 <CR><LF>
+- Fcnt        114 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 17:40:44.899 [RX] - A1000006EE06EE00000000000D<CR><LF>
+01/01 01:56:13:<CR><LF>
+TX Now: A1000006EE06EE0000000000<CR><LF>
+<CR><LF>
+01/01 01:56:13: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 17:40:48.455 [RX] - - Port        2 <CR><LF>
+- Fcnt        115 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 17:41:46.054 [RX] - A1000006EF06EF00000000000D<CR><LF>
+01/01 01:57:15:<CR><LF>
+TX Now: A1000006EF06EF0000000000<CR><LF>
+<CR><LF>
+01/01 01:57:15: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 17:41:49.609 [RX] - - Port        2 <CR><LF>
+- Fcnt        116 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 17:42:47.214 [RX] - A1000006F006F000000000000D<CR><LF>
+01/01 01:58:16:<CR><LF>
+TX Now: A1000006F006F00000000000<CR><LF>
+<CR><LF>
+01/01 01:58:16: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 17:42:50.769 [RX] - - Port        2 <CR><LF>
+- Fcnt        117 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 17:43:48.375 [RX] - A1000006F106F100000000000D<CR><LF>
+01/01 01:59:17:<CR><LF>
+TX Now: A1000006F106F10000000000<CR><LF>
+<CR><LF>
+01/01 01:59:17: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 17:43:51.930 [RX] - - Port        2 <CR><LF>
+- Fcnt        118 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 17:44:49.527 [RX] - A1000006F206F200000000000D<CR><LF>
+01/01 02:00:18:<CR><LF>
+TX Now: A1000006F206F20000000000<CR><LF>
+<CR><LF>
+01/01 02:00:18: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 17:44:53.082 [RX] - - Port        2 <CR><LF>
+- Fcnt        119 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 17:45:50.683 [RX] - A1000006F306F300000000000D<CR><LF>
+01/01 02:01:19:<CR><LF>
+TX Now: A1000006F306F30000000000<CR><LF>
+<CR><LF>
+01/01 02:01:19: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 17:45:54.238 [RX] - - Port        2 <CR><LF>
+- Fcnt        120 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 17:46:51.838 [RX] - A1000006F406F400000000000D<CR><LF>
+01/01 02:02:21:<CR><LF>
+TX Now: A1000006F406F40000000000<CR><LF>
+<CR><LF>
+01/01 02:02:21: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 17:46:55.393 [RX] - - Port        2 <CR><LF>
+- Fcnt        121 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 17:47:53.002 [RX] - A1000006F506F500000000000D<CR><LF>
+01/01 02:03:22:<CR><LF>
+TX Now: A1000006F506F50000000000<CR><LF>
+<CR><LF>
+01/01 02:03:22: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 17:47:56.558 [RX] - - Port        2 <CR><LF>
+- Fcnt        122 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 17:48:54.163 [RX] - A1000006F606F600000000000D<CR><LF>
+01/01 02:04:23:<CR><LF>
+TX Now: A1000006F606F60000000000<CR><LF>
+<CR><LF>
+01/01 02:04:23: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 17:48:57.718 [RX] - - Port        2 <CR><LF>
+- Fcnt        123 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 17:49:55.320 [RX] - A1000006F706F700000000000D<CR><LF>
+01/01 02:05:24:<CR><LF>
+TX Now: A1000006F706F70000000000<CR><LF>
+<CR><LF>
+01/01 02:05:24: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 17:49:58.875 [RX] - - Port        2 <CR><LF>
+- Fcnt        124 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 17:50:56.479 [RX] - A1000006F806F800000000000D<CR><LF>
+01/01 02:06:25:<CR><LF>
+TX Now: A1000006F806F80000000000<CR><LF>
+<CR><LF>
+01/01 02:06:25: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 17:51:00.035 [RX] - - Port        2 <CR><LF>
+- Fcnt        125 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 17:51:57.634 [RX] - A1000006F906F900000000000D<CR><LF>
+01/01 02:07:26:<CR><LF>
+TX Now: A1000006F906F90000000000<CR><LF>
+<CR><LF>
+01/01 02:07:26: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 17:52:01.189 [RX] - - Port        2 <CR><LF>
+- Fcnt        126 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 17:52:58.785 [RX] - A1000006FA06FA00000000000D<CR><LF>
+01/01 02:08:28:<CR><LF>
+TX Now: A1000006FA06FA0000000000<CR><LF>
+<CR><LF>
+01/01 02:08:28: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 17:53:02.336 [RX] - - Port        2 <CR><LF>
+- Fcnt        127 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 17:53:59.927 [RX] - A1000006FB06FB00000000000D<CR><LF>
+01/01 02:09:29:<CR><LF>
+TX Now: A1000006FB06FB0000000000<CR><LF>
+<CR><LF>
+01/01 02:09:29: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 17:54:03.483 [RX] - - Port        2 <CR><LF>
+- Fcnt        128 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>
+
+11/17/2025 17:55:01.082 [RX] - A1000006FC06FC00000000000D<CR><LF>
+01/01 02:10:30:<CR><LF>
+TX Now: A1000006FC06FC0000000000<CR><LF>
+<CR><LF>
+01/01 02:10:30: Sending Unconfirmed Data Up.<CR><LF>
+
+11/17/2025 17:55:04.636 [RX] - - Port        2 <CR><LF>
+- Fcnt        129 <CR><LF>
+- Data Rate   0 (SF12)<CR><LF>

@@ -1,0 +1,16 @@
+../Core/Src/main.cpp:99:5:int main()	104	static
+../Core/Src/main.cpp:189:6:void SystemClock_Config()	120	static
+../Core/Src/main.cpp:259:13:void MX_I2C3_Init()	8	static
+../Core/Src/main.cpp:308:13:void MX_RTC_Init()	8	static
+../Core/Src/main.cpp:344:13:void MX_USART1_UART_Init()	8	static
+../Core/Src/main.cpp:393:13:void MX_USART2_UART_Init()	8	static
+../Core/Src/main.cpp:441:13:void MX_USART3_UART_Init()	8	static
+../Core/Src/main.cpp:489:13:void MX_GPIO_Init()	48	static
+../Core/Src/main.cpp:550:14:const char* reset_cause_get_name(reset_cause_t)	24	static
+../Core/Src/main.cpp:600:15:reset_cause_t reset_cause_get()	16	static
+../Core/Src/main.cpp:652:6:void start_rtc_task(const void*)	16	static
+../Core/Src/main.cpp:676:6:void start_application_task(const void*)	24	static
+../Core/Src/main.cpp:750:6:void start_uplink_task(const void*)	24	static
+../Core/Src/main.cpp:836:6:void MPU_Config()	24	static
+../Core/Src/main.cpp:871:6:void HAL_TIM_PeriodElapsedCallback(TIM_HandleTypeDef*)	16	static
+../Core/Src/main.cpp:888:6:void Error_Handler()	4	static,ignoring_inline_asm
